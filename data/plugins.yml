@@ -1548,7 +1548,7 @@ plugins:
     tags: [subdirectory, install path, rewrite]
 
   - name: Telegram Bot
-    url: https://github.com/HedleyLamaar/yourls-telegram-bot
+    url: https://github.com/HedleyLamaar/telegram-bot
     description: Adds a Telegram bot to create generic or custom short links, view recent links, stats, and receive new link notifications.
     category: sharing
     tags: [telegram, bot, notifications]
